@@ -346,7 +346,13 @@ The project was completed collaboratively as part of my academic work.
 
 ### 📚 Professional Training
 
-**Data Solution 360**
+**SICIP BASIS(Python Programming)**
+
+- Advanced Python
+- Web Development with Django and APIs
+- Data Analysis with NumPy, Pandas, Matplotlib, and Seaborn
+
+**Data Solution 360(Data Analyst)**
 
 - Advanced Excel
 - SQL
@@ -357,9 +363,9 @@ The project was completed collaboratively as part of my academic work.
 <td width="50%" valign="top">
 
 ### 🏅 Certifications
-
+**SICIP BASIS**
+- Python Programming
 **GoEdu**
-
 - Know Thyself – Get Selectively Better
 - Climate Change, Human Mobility and Resilience
 - Optimization Using Artificial Intelligence: Hill Climbing Algorithm
