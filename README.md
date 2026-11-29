@@ -151,9 +151,7 @@ I enjoy working with data, understanding business performance, building interact
 
 ## 📈 Contributions Snake🐍
 
-<p align="center">
-  <img src="https://github.com/jahanurakter/jahanurakter/blob/main/github-metrics.svg" alt="GitHub Metrics" width="100%">
-</p>
+<img src="https://raw.githubusercontent.com/jahanurakter/jahanurakter/output/github-contribution-grid-snake.svg" width="100%" />
 
 ---
 
