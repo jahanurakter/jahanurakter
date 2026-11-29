@@ -142,7 +142,7 @@ I enjoy working with data, understanding business performance, building interact
   </a>
 </p>
 <p align="center">
-  <<p align="center">
+<p align="center">
   <a href="https://github.com/jahanurakter/Django-Projects"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jahanurakter&repo=Django-Projects&theme=tokyonight&hide_border=true" alt="Django-Projects"></a>
   <a href="https://github.com/jahanurakter/Advance-Python-Projects"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jahanurakter&repo=Advance-Python-Projects&theme=tokyonight&hide_border=true" alt="Advance-Python-Projects"></a>
 </p>
@@ -151,9 +151,7 @@ I enjoy working with data, understanding business performance, building interact
 
 ## 📈 Contributions
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jahanurakter&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph">
-</p>
+
 
 ---
 
