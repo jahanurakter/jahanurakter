@@ -120,7 +120,7 @@ I enjoy working with data, understanding business performance, building interact
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jahanurakter&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jahanurakter&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jahanurakter&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages">
 </p>
 
@@ -161,9 +161,8 @@ I enjoy working with data, understanding business performance, building interact
 
 <div align="center">
 
-<p align="center">
+<p align="left">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=141321&height=140&text=%E2%80%9CWithout%20data%2C%20you%27re%20just%20another%20person%20with%20an%20opinion.%E2%80%9D&fontColor=A9FEF7&fontSize=20&fontAlign=50&fontAlignY=42&desc=-%20W.%20Edwards%20Deming&descSize=16&descAlign=80&descAlignY=72" alt="Without data, you're just another person with an opinion. - W. Edwards Deming" width="90%">
-</p><div align="right"><i>- W. Edwards Deming</i></div>
 
 </div>
 
