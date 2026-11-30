@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./image/portfolio-cover.png" width="100%" alt="Jahanur Akter — Business Analysis, Data Analytics and Web Development"/>
+<p align="center">
+  <img src="image/portfolio-cover.png" alt="Jahanur Akter - Portfolio Cover" width="100%">
+</p>
 
 <br/>
 
