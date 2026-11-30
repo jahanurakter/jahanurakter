@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/portfolio-cover.png" width="100%" alt="Jahanur Akter — Business Analysis, Data Analytics and Web Development"/>
+<img src="./image/portfolio-cover.png" width="100%" alt="Jahanur Akter — Business Analysis, Data Analytics and Web Development"/>
 
 <br/>
 
@@ -14,8 +14,7 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=jahanurakter&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views">
-
+<img src="https://komarev.com/ghpvc/?username=jahanurakter&style=flat-square&color=0EA5E9&label=Profile+Views" alt="Profile views">
 </div>
 
 ---
