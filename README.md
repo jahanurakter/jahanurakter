@@ -52,7 +52,7 @@ I enjoy working with data, understanding business performance, building interact
 </tr>
 </table>
 
-- 📚 Currently learning **Deep Learning**
+- 📚 Currently learning **ML**
 
 <p align="center"><b>ANALYZE &nbsp;·&nbsp; BUILD &nbsp;·&nbsp; DEVELOP &nbsp;·&nbsp; GROW</b></p>
 
@@ -72,13 +72,13 @@ I enjoy working with data, understanding business performance, building interact
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"><br>
 <img src="https://img.shields.io/badge/C_PROGRAMMING-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"><br>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
 </td>
 <td valign="top">
 <img src="https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"><br>
 <img src="https://img.shields.io/badge/APIs-0F766E?style=for-the-badge&logo=json&logoColor=white" alt="APIs">
 </td>
 <td valign="top">
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
 <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 <img src="https://img.shields.io/badge/POSTGRESQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
 </td>
@@ -100,6 +100,7 @@ I enjoy working with data, understanding business performance, building interact
 <img src="https://img.shields.io/badge/DAX-7048E8?style=for-the-badge&logo=powerbi&logoColor=white" alt="DAX"><br>
 <img src="https://img.shields.io/badge/POWER_QUERY-0F6CBD?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Power Query"><br>
 <img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
+<img src="https://img.shields.io/badge/ADVANCED%20EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Advanced Excel">
 </td>
 <td valign="top">
 <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"><br>
@@ -127,25 +128,6 @@ I enjoy working with data, understanding business performance, building interact
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=jahanurakter&theme=tokyonight&hide_border=true" alt="GitHub streak">
-</p>
-
----
-
-## 📌 Pinned Repositories
-
-<p align="center">
-  <a href="https://github.com/jahanurakter/Powerbi-Projects"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jahanurakter&repo=Powerbi-Projects&theme=tokyonight&hide_border=true" alt="Powerbi-Projects"></a>
-  <a href="https://github.com/jahanurakter/Excel-Projects"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jahanurakter&repo=Excel-Projects&theme=tokyonight&hide_border=true" alt="Excel-Projects"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/jahanurakter/Data-Analysis-With-Python">
-   <img src="https://github-readme-stats.vercel.app/api/pin/?username=jahanurakter&repo=Data-Analysis-With-Python&theme=tokyonight&hide_border=true" alt="Data Analysis with Python">
-  </a>
-</p>
-<p align="center">
-<p align="center">
-  <a href="https://github.com/jahanurakter/Django-Projects"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jahanurakter&repo=Django-Projects&theme=tokyonight&hide_border=true" alt="Django-Projects"></a>
-  <a href="https://github.com/jahanurakter/Advance-Python-Projects"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jahanurakter&repo=Advance-Python-Projects&theme=tokyonight&hide_border=true" alt="Advance-Python-Projects"></a>
 </p>
 
 ---
